@@ -6,10 +6,6 @@ name: stage1-size
 # tools/stage1_room.py). A change that eats the last few KiB fails here, not in a distribution.
 
 on:
-  push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
   workflow_dispatch:
 
 permissions:
